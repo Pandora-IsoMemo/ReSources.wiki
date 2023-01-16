@@ -1,4 +1,4 @@
-This is the resources wiki!
+This is the ReSources wiki!
 
 Please take your time and read these instructions carefully.
 
