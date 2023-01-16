@@ -1,0 +1,4 @@
+- [[ Home ]]
+- [[ Getting started ]]
+- [[ FAQ ]]
+- [[ How to report bugs ]]
