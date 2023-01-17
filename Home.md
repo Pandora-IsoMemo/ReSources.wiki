@@ -1,7 +1,5 @@
 Welcome to the ReSources wiki!
 
-You can access the App via https://isomemoapp.com/app/resources
-
 To access the Application you have two options:
 
 1. You can access the Web App via:
